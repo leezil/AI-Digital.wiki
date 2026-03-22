@@ -254,6 +254,8 @@ ___
 ## 질문 3: AI나 FA에서 사용하는 로봇 개발을 위해 공부해야할 것들은 무엇이 있을까? 설명은 없이 무슨 기술들이 필요하다 만 정리해줘
 
 | AI모델 | 답변 |
-| ---   | ---  |
-| GPT   | 기계공학<br>전기전자공학<br>컴퓨터공학<br>제어공학<br>로봇공학<br>인공지능<br>컴퓨터 비전<br>자연어 처리<br>임베디드 시스템<br>신호 처리<br>경로 계획<br>강화학습 |
-| Gemini | **하드웨어 및 제어 설계 (Hardware & Control)**<br>-기계설계 및 CAD<br>-동역학 및 기구학<br>-모터제어<br>-센서인터페이스<br>**소프트웨어 및 임베디드(Software & Embedded)**<br>-프로그래밍언어(C,C++)<br>-ROS(Robot Operating System)<br>-임베디드 시스템(MCU, PLC 등)<br>-RTOS<br>인공지능 및 비전
+|--------|------|
+| GPT    | 기계공학<br>전기전자공학<br>컴퓨터공학<br>제어공학<br>로봇공학<br>인공지능<br>컴퓨터 비전<br>자연어 처리<br>임베디드 시스템<br>신호 처리<br>경로 계획<br>강화학습 |
+| Gemini | **하드웨어 및 제어 설계 (Hardware & Control)**<br>-기계설계 및 CAD<br>-동역학 및 기구학<br>-모터제어<br>-센서인터페이스<br>**소프트웨어 및 임베디드(Software & Embedded)**<br>-프로그래밍언어(C,C++)<br>-ROS(Robot Operating System)<br>-임베디드 시스템(MCU, PLC 등)<br>-RTOS<br>**인공지능 및 비전 (AI & Computer Vision)**<br>-머신 비전: OpenCV를 활용한 이미지 처리 및 객체 인식<br>-딥러닝 모델: 객체 검출(YOLO, SSD), 세그멘테이션, 강화학습(RL)<br>-SLAM 및 내비게이션: 자율 주행 로봇의 지도 작성 및 위치 추정 기술<br>-에지 컴퓨팅: NVIDIA Jetson 등 하드웨어 가속기 활용<br>**산업 현장 최적화 (Industrial Optimization)**<br>-통신 프로토콜: EtherCAT, CAN, Modbus, TCP/IP 등 산업용 통신<br>-디지털 트윈: NVIDIA Isaac Sim, Gazebo 등을 활용한 가상 시뮬레이션<br>-안전 규격: ISO 10218(산업용 로봇 안전 규격) 및 협동 로봇 안전 기준 |
+| Claude | **프로그래밍 언어**<br>-Python<br>-C++<br>-Java<br>-ROS (Robot Operating System)<br>**하드웨어/전자공학**<br>-마이크로컨트롤러 (Arduino, Raspberry Pi)<br>-센서 (카메라, 라이다, IMU, 초음파)<br>-모터 제어<br>-전력 관리 회로<br>**로봇 공학 기초**<br>-기구학 (Kinematics)<br>-동역학 (Dynamics)<br>-모션 플래닝<br>-제어 이론<br>**머신러닝/AI**<br>-컴퓨터 비전<br>-딥러닝<br>-강화학습<br>-객체 인식<br>**수학**<br>-선형대수<br>-확률/통계<br>-미적분<br>**기계/설계**<br>-CAD (SolidWorks, Fusion 360)<br>-3D 프린팅<br>-기계 부품 설계<br>**통신/네트워크**<br>-무선 통신 (WiFi, Bluetooth)<br>-실시간 데이터 처리 |
+
