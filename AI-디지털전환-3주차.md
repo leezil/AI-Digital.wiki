@@ -101,7 +101,7 @@
 
 ***
 
-# ⚙️ Activity4: AI 성능 개선하기
+# Activity4: AI 성능 개선하기
 
 <details open>
 <summary><b>📁 성능 개선 과정</b></summary>
@@ -160,4 +160,32 @@
 
 
 
+# Activity5: 발표 및 토론
+<details open>
+<summary><b>📁 토론 질문</b></summary>
+
+<br>
+
+<details>
+<summary><b>&nbsp;&nbsp;└ Q1. 이 AI가 지도학습인 이유?</b></summary>
+
+👉 뚜렷한 정답이 있는 데이터를 사용해 학습했기 때문인 것 같습니다
+
+</details>
+
+<details>
+<summary><b>&nbsp;&nbsp;└ Q2. 포켓몬 AI가 더 정확한 이유?</b></summary>
+
+👉 색상 등 특징이 뚜렷해서 구분하기가 더 용이하고, 과일 종류의 경우는 형태나 색상이 비슷한 것이 많기 때문에 더 어려운 것 같습니다
+
+</details>
+
+<details>
+<summary><b>&nbsp;&nbsp;└ Q3. 실제 마트용 과일 AI 만들려면?</b></summary>
+
+👉 과일 종류마다 각각 다른 클래스와 필터, 조명, 실내여부 등 다양한 환경에서 촬영된 사진을 이용하여 충분한 학습이 필요할 것 같습니다
+
+</details>
+
+</details>
 
