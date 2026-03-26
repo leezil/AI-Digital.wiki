@@ -101,9 +101,45 @@
 
 ***
 
-# Activity4: AI 성능 개선하기
+# ⚙️ Activity4: AI 성능 개선하기
 
+<details open>
+<summary><b>📁 성능 개선 과정</b></summary>
 
+<br>
+
+<details>
+<summary><b>&nbsp;&nbsp;└ 📉 문제 상황 (오분류 발생)</b></summary>
+
+레몬을 오렌지로 높은 확률(84%)로 잘못 인식
+
+<p align="center">
+<img width="266" src="https://github.com/user-attachments/assets/22dd2076-9891-4cc2-97e9-9a55b7abc82a" />
+</p>
+
+</details>
+
+<details>
+<summary><b>&nbsp;&nbsp;└ ➕ 데이터 추가 (오렌지 이미지 5장)</b></summary>
+
+<p align="center">
+<img width="240" src="https://github.com/user-attachments/assets/7d96f9ce-3fd8-47f9-9c86-e1a353142f06" />
+</p>
+
+</details>
+
+<details>
+<summary><b>&nbsp;&nbsp;└ 📊 개선 결과</b></summary>
+
+이미지 추가 후에도 여전히 84%로 큰 변화 없음
+
+<p align="center">
+<img width="263" src="https://github.com/user-attachments/assets/f2ae7cbe-f4f0-4aa0-8ad2-5b30287f4034" />
+</p>
+
+</details>
+
+</details>
 
 
 
