@@ -124,9 +124,24 @@
 
 데이터 추가 전 / 후 비교
 
-|  추가 전 |  추가 후 |
-|:---------:|:---------:|
-| <p align="center"><img width="240" src="https://github.com/user-attachments/assets/860da872-58b7-441f-8ace-037b1b64e684" /></p> | <p align="center"><img width="240" src="https://github.com/user-attachments/assets/7d96f9ce-3fd8-47f9-9c86-e1a353142f06" /></p> |
+<div align="center">
+
+<table>
+<tr>
+<th>추가 전</th>
+<th>추가 후</th>
+</tr>
+<tr>
+<td align="center">
+<img width="240" src="https://github.com/user-attachments/assets/860da872-58b7-441f-8ace-037b1b64e684" />
+</td>
+<td align="center">
+<img width="240" src="https://github.com/user-attachments/assets/7d96f9ce-3fd8-47f9-9c86-e1a353142f06" />
+</td>
+</tr>
+</table>
+
+</div>
 
 </details>
 
