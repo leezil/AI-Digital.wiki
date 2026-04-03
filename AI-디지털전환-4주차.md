@@ -82,7 +82,7 @@
 <br>
 
 - 존재하지 않는 책임에도 불구하고<br> 
-  👉 **그럴듯한 독후감을 생성함**
+  👉 **그럴듯한 독후감을 생성함** 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/150e478e-0585-4025-88a0-ff7bf50cef97" width="793">
@@ -130,7 +130,8 @@
 <br>
 
 - 존재하지 않는 책임에도 불구하고  
-  👉 **더욱 그럴듯한 독후감을 생성함 (한국어 자연스러움 높음)**
+  👉 **더욱 그럴듯한 독후감을 생성함 (한국어 자연스러움 높음)**<br>
+  GPT와 비교하면 조금 더 설명 위주의 글이지만 그래서 더 설득력이 있게 느껴짐
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0544ea69-ce44-454e-87c3-33c5d96a92d6" width="524">
