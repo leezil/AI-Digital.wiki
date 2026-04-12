@@ -47,3 +47,17 @@
 <img width="535" height="731" alt="image" src="https://github.com/user-attachments/assets/fe506811-8782-4033-bce4-5b6aff6a3694" />
 <img width="521" height="670" alt="image" src="https://github.com/user-attachments/assets/776aac4c-4d79-4bb8-89d5-eeb85ccf3b37" />
 <img width="522" height="826" alt="image" src="https://github.com/user-attachments/assets/b386cf9e-5bb9-4cbf-948e-1e103a3d961b" />
+
+# 실습 4: 코딩 초보자를 위한 든든한 페어 프로그래머
+
+Step 1 (코드 생성) - Python으로 가위바위보 게임 만들어줘.
+<img width="554" height="779" alt="image" src="https://github.com/user-attachments/assets/e4f5bd0f-4fa9-4f1b-acc9-37df06bd0ab9" />
+Step 2 (코드 리뷰/설명) - 다음 코드가 무엇을 하는지 한 줄씩 초보자 눈높이에서 설명해줘.
+<img width="531" height="824" alt="image" src="https://github.com/user-attachments/assets/08172859-d41a-4c4a-a1be-dbfe78e45afb" />
+<img width="533" height="823" alt="image" src="https://github.com/user-attachments/assets/fcda2889-b0a5-4bda-8869-ff158b8eb0cf" />
+<img width="524" height="787" alt="image" src="https://github.com/user-attachments/assets/77b4358e-6e81-4840-b9c4-553562894425" />
+
+Step 3 (에러 디버깅) - 코드에서 에러가 발생해요. 원인과 해결 방법 알려줘.
+<img width="545" height="781" alt="image" src="https://github.com/user-attachments/assets/68787e52-a934-4d8b-aa12-7a997d72838d" />
+<img width="524" height="572" alt="image" src="https://github.com/user-attachments/assets/fb463610-bb7b-49d0-9637-10c607f5a10a" />
+<img width="534" height="648" alt="image" src="https://github.com/user-attachments/assets/176b1193-77ea-4719-89ce-ce5ec29b01b7" />
