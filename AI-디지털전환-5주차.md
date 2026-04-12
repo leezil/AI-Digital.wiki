@@ -1,6 +1,4 @@
-<details open>
-<summary><b># 실습 1 : 모호한 질문이 실패하는 이유</b></summary>
-
+# 실습 1 : 모호한 질문이 실패하는 이유
 ## 1-1 여행계획
 
 <details>
@@ -75,8 +73,7 @@
 
 ---
 
-<details open>
-<summary><b># 실습 2 : 대학생의 현실적인 고민을 해결하는 맞춤형 글쓰기</b></summary>
+# 실습 2 : 대학생의 현실적인 고민을 해결하는 맞춤형 글쓰기
 
 <details>
 <summary>2-1 과제 연장 요청</summary>
@@ -109,8 +106,7 @@
 
 ---
 
-<details open>
-<summary><b># 실습 3: 나만의 1:1 맞춤형 학습 도우미 구축하기</b></summary>
+# 실습 3: 나만의 1:1 맞춤형 학습 도우미 구축하기
 
 <details>
 <summary>3-1 개념 설명 요청 - 머신러닝(지도/비지도/강화) 차이 설명</summary>
@@ -148,8 +144,7 @@
 
 ---
 
-<details open>
-<summary><b># 실습 4: 코딩 초보자를 위한 든든한 페어 프로그래머</b></summary>
+실습 4: 코딩 초보자를 위한 든든한 페어 프로그래머
 
 <details>
 <summary>Step 1 (코드 생성) - Python으로 가위바위보 게임 만들어줘.</summary>
