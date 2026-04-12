@@ -27,3 +27,23 @@
 <img width="609" height="871" alt="image" src="https://github.com/user-attachments/assets/38a9f48d-ca67-4776-a561-0732f41ab9e1" />
 <img width="583" height="801" alt="image" src="https://github.com/user-attachments/assets/d60fccd7-f175-421f-8d95-522ffd98c62b" />
 
+# 실습 2 : 대학생의 현실적인 고민을 해결하는 맞춤형 글쓰기
+2-1 과제 연장 요청
+<img width="601" height="528" alt="image" src="https://github.com/user-attachments/assets/42868f03-c13b-4ccc-9c65-c787390e7ca9" />
+2-2 동아리 자소서
+<img width="630" height="252" alt="image" src="https://github.com/user-attachments/assets/82a797de-e7fd-4a85-a343-b0176899413e" />
+2-3 신입생 블로그
+<img width="599" height="446" alt="image" src="https://github.com/user-attachments/assets/6248e89c-8686-4db9-b12e-b8522d84a39f" />
+
+# 실습 3: 나만의 1:1 맞춤형 학습 도우미 구축하기
+3-1 개념 설명 요청 - 머신러닝(지도/비지도/강화) 차이 설명
+<img width="596" height="657" alt="image" src="https://github.com/user-attachments/assets/81754174-0324-45c8-a2e9-7229a97360a5" />
+<img width="589" height="650" alt="image" src="https://github.com/user-attachments/assets/403ea1e9-3849-4729-bfec-7949915a551a" />
+<img width="596" height="521" alt="image" src="https://github.com/user-attachments/assets/fef035b8-570a-4d4f-a395-c1ffcadca957" />
+3-2 맞춤형 퀴즈 생성 - LLM원리 객관식 문제 5개
+<img width="606" height="690" alt="image" src="https://github.com/user-attachments/assets/c644ee07-c923-4f5d-a05b-4cd1dafdbcf6" />
+<img width="589" height="743" alt="image" src="https://github.com/user-attachments/assets/609c7d6b-5b61-4e6c-813f-49ad9981380d" />
+3-3 학습 계획 수립 - Python 프로그래밍 한 달 독학 계획
+<img width="535" height="731" alt="image" src="https://github.com/user-attachments/assets/fe506811-8782-4033-bce4-5b6aff6a3694" />
+<img width="521" height="670" alt="image" src="https://github.com/user-attachments/assets/776aac4c-4d79-4bb8-89d5-eeb85ccf3b37" />
+<img width="522" height="826" alt="image" src="https://github.com/user-attachments/assets/b386cf9e-5bb9-4cbf-948e-1e103a3d961b" />
