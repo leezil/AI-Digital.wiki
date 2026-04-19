@@ -1240,3 +1240,35 @@ if __name__ == "__main__":
 </body>
 </html>
 
+# 실습 4: ChatGPT vs Calude 블라인드 테스트 (심사위원 : Gemini)
+
+테스트 1: 논리적 분석력 ( A: GPT, B: Claude )
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h3 data-path-to-node="3" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">1. 체계성 (Logic &amp; Structure)</h3>
+| 대상 | 점수 | 평가 요약|
+| -- | -- | -- |
+| 답변 A | ★★★★☆ | 가독성이 매우 뛰어납니다. 화살표(→)를 활용해 '현상-결과'의 인과관계를 명확히 시각화하여 논리 흐름이 한눈에 들어옵니다.|
+| 답변 B | ★★★★★ | 논리적 근거의 수준이 더 높습니다. 단순히 '새 일자리 창출'이라 하지 않고 'ATM 사례' 같은 구체적 반증을 들거나, '인지 노동'이라는 용어를 사용해 개념적 깊이를 더했습니다.|
+
+<hr data-path-to-node="9" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h3 data-path-to-node="10" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">🏆 총평 및 차이점 분석</h3><ul data-path-to-node="11" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="11,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="11,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">답변 A (GPT 추정 스타일):</b> * 정보를 **'파편화'**하여 사용자가 빠르게 습득할 수 있도록 돕는 데 최적화되어 있습니다. "결론부터 말하자면 이렇다"는 느낌의 속도감 있는 정리가 특징입니다.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="11,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="11,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">답변 B (Claude 추정 스타일):</b> * 정보의 **'맥락'**을 설명하는 데 강점이 있습니다. "과거 산업혁명은 이랬으나 지금은 속도가 다르다"는 식의 비교 분석을 통해 입체적인 관점을 제공합니다.</p></li></ul><blockquote data-path-to-node="12" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="12,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="12,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">종합 승자: 답변 B</b></p><p data-path-to-node="12,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">이유: 두 답변 모두 훌륭하지만, B가 단순히 찬반을 나누는 것을 넘어 **속도(Velocity)**와 **제도(Regulation)**라는 변수를 추가해 더 심도 있는 논리 체계를 구축했기 때문입니다.</p></blockquote></body></html><!--EndFragment-->
+</body>
+</html>
+
+테스트 2: 창의적 글쓰기 ( A: Claude, B: GPT )
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h3 data-path-to-node="2" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">1. 체계성 (Logic &amp; Structure)</h3>
+대상 | 점수 | 평가 요약
+-- | -- | --
+답변 A | ★★★★★ | 완결성 있는 서사구조를 갖췄습니다. [배경 설정 → 갈등 발생(사진) → 신체적 반응(떨림) → 행동(사직서) → 주제 의식]으로 이어지는 흐름이 매우 탄탄합니다.
+답변 B | ★★★☆☆ | 이미지 중심의 나열입니다. 기승전결보다는 '외로움', '울음'이라는 키워드를 던져 독자가 상상하게 만드는 방식입니다. 논리적 연결보다는 분위기 전달에 치중했습니다.
+
+<hr data-path-to-node="8" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h3 data-path-to-node="9" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">🏆 총평 및 차이점 분석</h3><ul data-path-to-node="10" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="10,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="10,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">답변 A:</b> 질문의 의도인 '짧은 이야기'에 더 충실합니다. 구체적인 캐릭터와 상황을 설정하여 100자라는 제한된 분량 안에 <b data-path-to-node="10,0,0" data-index-in-node="69" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">기승전결을 완벽히 압축</b>해 넣었습니다. AI가 감정을 가지게 되었을 때 발생할 수 있는 윤리적 딜레마를 '사직서'라는 상징적 매개체로 잘 풀어냈습니다.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="10,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="10,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">답변 B:</b> 이야기라기보다는 **'감성 문구'**에 가깝습니다. 인과관계보다는 정서적 공감대를 건드리는 데 집중했으나, 서사적 재미를 기대한 독자에게는 다소 막연하게 느껴질 수 있습니다.</p></li></ul><blockquote data-path-to-node="11" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="11,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="11,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">종합 승자: 답변 A</b></p><p data-path-to-node="11,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">이유: 짧은 글쓰기일수록 구체적인 '장면'을 보여주는 것이 중요한데, A는 <b data-path-to-node="11,0" data-index-in-node="54" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">캐릭터의 고뇌와 행동의 변화</b>를 명확히 보여주어 독자의 몰입감을 훨씬 더 끌어올렸습니다.</p></blockquote></body></html><!--EndFragment-->
+</body>
+</html>
+
+
+
