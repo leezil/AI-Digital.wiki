@@ -1,24 +1,81 @@
-# 실습 1: Claude 시작하기와 첫 대화
+---
+
+<details>
+<summary>📘 실습 1: Claude 시작하기와 첫 대화</summary>
+
+<br>
+
+<div align="center">
 <img width="674" height="700" alt="image" src="https://github.com/user-attachments/assets/8d075b58-31a8-4c52-bd91-d3d654e88c6c" />
+</div>
 
-# 실습 2: 긴 문서 완벽하게 요약하기
+</details>
+
+---
+
+<details>
+<summary>📘 실습 2: 긴 문서 완벽하게 요약하기</summary>
+
+<br>
+
+<div align="center">
 <img width="621" height="427" alt="image" src="https://github.com/user-attachments/assets/3ceee430-772f-43d1-b1df-0f6f62bc00ad" />
+</div>
+
+<br>
+
+<div align="center">
 <img width="573" height="700" alt="image" src="https://github.com/user-attachments/assets/90fc5fb8-42c0-4ed1-84d9-98a7d4c6acc1" />
+</div>
 
-# 실습 2 심화: 문서 기반 심층 질의응답
+</details>
+
+---
+
+<details>
+<summary>📘 실습 2 심화: 문서 기반 심층 질의응답</summary>
+
+<br>
+
+<div align="center">
 <img width="669" height="642" alt="image" src="https://github.com/user-attachments/assets/a5be6261-b8cf-4bd5-82f9-3efdae4055b0" />
+</div>
+
+<br>
+
+<div align="center">
 <img width="618" height="591" alt="image" src="https://github.com/user-attachments/assets/c8892f05-1d8a-48fe-813f-892fb6617436" />
+</div>
+
+<br>
+
+<div align="center">
 <img width="537" height="574" alt="image" src="https://github.com/user-attachments/assets/f2f3d21c-37bd-4c89-8f0b-66946cf96ef4" />
+</div>
+
+<br>
+
+<div align="center">
 <img width="652" height="708" alt="image" src="https://github.com/user-attachments/assets/c0b5b76f-ca41-4e72-86a2-ab973b020ec7" />
+</div>
 
-# 실습 3: 조건이 부여된 복잡한 코드 생성 
-질문 : 
-Python으로 할 일 관리 프로그램(To-Do List) 만들기
-필수 기능 - 할 일 추가, 목록 보기, 완료 표시, 삭제, Json파일 저장 및 불러오기
-코드 작성조건 - 함수로 모듈화 및 예외 처리 포함, 초보자도 이해할 수 있는 상세한 주석, 사용자 친화적인 메뉴 인터페이스
+</details>
 
-답변 : 
-```Python
+---
+
+<details>
+<summary>📘 실습 3: 조건이 부여된 복잡한 코드 생성</summary>
+
+<br>
+
+질문 :  
+Python으로 할 일 관리 프로그램(To-Do List) 만들기  
+필수 기능 - 할 일 추가, 목록 보기, 완료 표시, 삭제, Json파일 저장 및 불러오기  
+코드 작성조건 - 함수로 모듈화 및 예외 처리 포함, 초보자도 이해할 수 있는 상세한 주석, 사용자 친화적인 메뉴 인터페이스  
+
+답변 :
+
+```python
 """
 할 일 관리 프로그램 (To-Do List Manager)
 작성자: Claude
@@ -333,9 +390,17 @@ if __name__ == "__main__":
         # 예상치 못한 오류 발생 시
         print(f"\n⚠ 예상치 못한 오류가 발생했습니다: {e}")
 ```
-# 실습 3 심화: 시니어 개발자 수준의 코드 리뷰
-Mission1: 객체지향(OOP) 리팩토링 요청
-``` Python
+
+</details>
+
+---
+
+<details>
+<summary>📘 실습 3 심화: 시니어 개발자 수준의 코드 리뷰</summary>
+
+<br>
+
+```python
 """
 할 일 관리 프로그램 (To-Do List Manager) - OOP 버전
 작성자: Claude
@@ -951,324 +1016,119 @@ if __name__ == "__main__":
         print(f"\n⚠ 예상치 못한 오류가 발생했습니다: {e}")
 ```
 
-<html>
-<body>
-<!--StartFragment--><h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">🏗️ 클래스 구조 설계</h2>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">5개의 클래스로 분리:</h3>
-<div role="group" aria-label="코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre-wrap;"><span><span>TodoApp (컨트롤러)
-</span></span><span>  ├── TodoManager (비즈니스 로직)
-</span><span>  │       └── Todo (데이터 모델) 
-</span><span>  ├── FileHandler (파일 입출력)
-</span><span>  └── TodoUI (사용자 인터페이스)</span></code></pre></div></div>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">각 클래스의 역할:</h3>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>1. Todo 클래스</strong> - 할 일 하나를 표현</p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">속성: id, task, completed, created_at</li>
-<li class="whitespace-normal break-words pl-2">메서드: <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">mark_completed()</code>, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">to_dict()</code>, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">from_dict()</code></li>
-<li class="whitespace-normal break-words pl-2"><strong>역할</strong>: 데이터 캡슐화, 개별 할 일 관련 동작</li>
-</ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>2. TodoManager 클래스</strong> - 할 일 목록 관리</p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">속성: todos (Todo 객체 리스트), _next_id</li>
-<li class="whitespace-normal break-words pl-2">메서드: <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">add_todo()</code>, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">delete_todo()</code>, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">complete_todo()</code>, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">get_statistics()</code></li>
-<li class="whitespace-normal break-words pl-2"><strong>역할</strong>: 비즈니스 로직, CRUD 작업</li>
-</ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>3. FileHandler 클래스</strong> - 파일 처리 전담</p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">속성: filename</li>
-<li class="whitespace-normal break-words pl-2">메서드: <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">load()</code>, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">save()</code></li>
-<li class="whitespace-normal break-words pl-2"><strong>역할</strong>: JSON 파일 읽기/쓰기, 데이터 변환</li>
-</ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>4. TodoUI 클래스</strong> - 사용자 인터페이스 전담</p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">메서드: <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">show_menu()</code>, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">get_input()</code>, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">display_todos()</code></li>
-<li class="whitespace-normal break-words pl-2"><strong>역할</strong>: 화면 출력, 사용자 입력 처리</li>
-</ul>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>5. TodoApp 클래스</strong> - 전체 조율</p>
-<ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
-<li class="whitespace-normal break-words pl-2">속성: manager, file_handler, ui</li>
-<li class="whitespace-normal break-words pl-2">메서드: <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">run()</code>, <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">_handle_add_todo()</code> 등</li>
-<li class="whitespace-normal break-words pl-2"><strong>역할</strong>: 애플리케이션 흐름 제어</li>
-</ul>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">🎯 메서드 역할</h2>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">핵심 메서드 설명:</h3>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>Todo.mark_completed()</strong></p>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># 할 일을 완료 상태로 변경</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 반환: 성공 여부 (이미 완료면 False)</span><span>
-</span></span><span><span>todo</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>mark_completed</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>  </span><span class="token token" style="color: rgb(110, 118, 135);"># 자신의 상태를 직접 변경</span></span></code></pre></div></div>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>TodoManager.add_todo()</strong></p>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># 새 Todo 객체 생성하고 리스트에 추가</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 입력 검증 포함</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 반환: 생성된 Todo 객체 (실패 시 None)</span></span></code></pre></div></div>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>FileHandler.save()</strong></p>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># TodoManager의 모든 Todo를 JSON으로 저장</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># Todo 객체 → 딕셔너리 → JSON 변환</span></span></code></pre></div></div>
-<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]"><strong>TodoUI.display_todos()</strong></p>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># Todo 객체 리스트를 보기 좋게 출력</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># UI만 담당, 로직은 포함하지 않음</span></span></code></pre></div></div>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">🌟 왜 OOP가 더 좋은가?</h2>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">✅ 1. 책임 분리 (Single Responsibility)</h3>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># 절차지향: 한 함수가 여러 일을 함</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(129, 0, 194);">def</span><span> </span><span class="token token" style="color: rgb(0, 81, 194);">add_todo</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span>todos</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span class="token token" style="color: rgb(43, 48, 59);">:</span><span>
-</span></span><span><span>    </span><span class="token token" style="color: rgb(129, 0, 194);">print</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(0, 128, 0);">"메뉴"</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>        </span><span class="token token" style="color: rgb(110, 118, 135);"># UI</span><span>
-</span></span><span><span>    task </span><span class="token token" style="color: rgb(20, 24, 31);">=</span><span> </span><span class="token token" style="color: rgb(179, 74, 0);">input</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>       </span><span class="token token" style="color: rgb(110, 118, 135);"># 입력</span><span>
-</span></span><span><span>    </span><span class="token token" style="color: rgb(129, 0, 194);">if</span><span> </span><span class="token token" style="color: rgb(129, 0, 194);">not</span><span> task</span><span class="token token" style="color: rgb(43, 48, 59);">:</span><span> </span><span class="token token" style="color: rgb(129, 0, 194);">return</span><span>  </span><span class="token token" style="color: rgb(110, 118, 135);"># 검증</span><span>
-</span></span><span><span>    todos</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>append</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>    </span><span class="token token" style="color: rgb(110, 118, 135);"># 로직</span><span>
-</span></span><span><span>    save_file</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>          </span><span class="token token" style="color: rgb(110, 118, 135);"># 파일</span><span>
-</span></span><span>
-</span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 객체지향: 각자의 책임만</span><span>
-</span></span><span><span>ui</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>get_input</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>      </span><span class="token token" style="color: rgb(110, 118, 135);"># UI만</span><span>
-</span></span><span><span>manager</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>add_todo</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>  </span><span class="token token" style="color: rgb(110, 118, 135);"># 로직만</span><span>
-</span></span><span><span>file_handler</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>save</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span> </span><span class="token token" style="color: rgb(110, 118, 135);"># 파일만</span></span></code></pre></div></div>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">✅ 2. 유지보수 용이</h3>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># 파일 저장 방식 변경 시</span><span>
-</span></span><span>
-</span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 절차지향: 여러 함수 수정</span><span>
-</span></span><span><span>save_todos</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span> 수정
-</span></span><span><span>load_todos</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span> 수정
-</span></span><span><span>main</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span> 여러 곳 수정
-</span></span><span>
-</span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 객체지향: FileHandler만 교체</span><span>
-</span></span><span><span>app</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>file_handler </span><span class="token token" style="color: rgb(20, 24, 31);">=</span><span> DatabaseHandler</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>  </span><span class="token token" style="color: rgb(110, 118, 135);"># 한 줄!</span></span></code></pre></div></div>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">✅ 3. 재사용성</h3>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># 다른 프로젝트에서 재사용</span><span>
-</span></span><span>
-</span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 절차지향: 함수 복사</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 객체지향: import만</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(129, 0, 194);">from</span><span> todo_manager </span><span class="token token" style="color: rgb(129, 0, 194);">import</span><span> TodoManager
-</span></span><span><span>manager </span><span class="token token" style="color: rgb(20, 24, 31);">=</span><span> TodoManager</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>  </span><span class="token token" style="color: rgb(110, 118, 135);"># 바로 사용</span></span></code></pre></div></div>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">✅ 4. 확장성</h3>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># 새 기능 추가</span><span>
-</span></span><span>
-</span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 기존 코드는 그대로, 새 클래스 추가</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(129, 0, 194);">class</span><span> </span><span class="token token" style="color: rgb(179, 74, 0);">RecurringTodo</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span>Todo</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span class="token token" style="color: rgb(43, 48, 59);">:</span><span>
-</span></span><span><span>    </span><span class="token token" style="color: rgb(129, 0, 194);">def</span><span> </span><span class="token token" style="color: rgb(0, 81, 194);">__init__</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span>self</span><span class="token token" style="color: rgb(43, 48, 59);">,</span><span> task</span><span class="token token" style="color: rgb(43, 48, 59);">,</span><span> todo_id</span><span class="token token" style="color: rgb(43, 48, 59);">,</span><span> interval</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span class="token token" style="color: rgb(43, 48, 59);">:</span><span>
-</span></span><span><span>        </span><span class="token token" style="color: rgb(179, 74, 0);">super</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>__init__</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span>task</span><span class="token token" style="color: rgb(43, 48, 59);">,</span><span> todo_id</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>
-</span></span><span><span>        self</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>interval </span><span class="token token" style="color: rgb(20, 24, 31);">=</span><span> interval
-</span></span><span>
-</span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># TodoManager는 수정 없이도 사용 가능</span></span></code></pre></div></div>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">✅ 5. 테스트 용이성</h3>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># UI 없이 로직만 테스트 가능</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(129, 0, 194);">def</span><span> </span><span class="token token" style="color: rgb(0, 81, 194);">test_add_todo</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span class="token token" style="color: rgb(43, 48, 59);">:</span><span>
-</span></span><span><span>    manager </span><span class="token token" style="color: rgb(20, 24, 31);">=</span><span> TodoManager</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>
-</span></span><span><span>    todo </span><span class="token token" style="color: rgb(20, 24, 31);">=</span><span> manager</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>add_todo</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(0, 128, 0);">"테스트"</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span>
-</span></span><span><span>    </span><span class="token token" style="color: rgb(129, 0, 194);">assert</span><span> </span><span class="token token" style="color: rgb(179, 74, 0);">len</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span>manager</span><span class="token token" style="color: rgb(43, 48, 59);">.</span><span>get_all_todos</span><span class="token token" style="color: rgb(43, 48, 59);">(</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span class="token token" style="color: rgb(43, 48, 59);">)</span><span> </span><span class="token token" style="color: rgb(20, 24, 31);">==</span><span> </span><span class="token token" style="color: rgb(0, 128, 128);">1</span></span></code></pre></div></div>
-<h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">✅ 6. 협업 편의성</h3>
-<div role="group" aria-label="python 코드" tabindex="0" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
-  items-center
-  justify-center
-  relative
-  isolate
-  shrink-0
-  can-focus
-  select-none
-  disabled:pointer-events-none
-  disabled:opacity-50
-  disabled:shadow-none
-  disabled:drop-shadow-none border-transparent
-          transition
-          font-base
-          duration-300
-          ease-[cubic-bezier(0.165,0.85,0.45,1)] h-8 w-8 rounded-md backdrop-blur-md _fill_10ocf_9 _ghost_10ocf_96" type="button" aria-label="클립보드에 복사" data-state="closed"><div class="relative"><div class="transition-all opacity-100 scale-100" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-100 scale-100" aria-hidden="true" style="flex-shrink: 0;"><path d="M12.5 3A1.5 1.5 0 0 1 14 4.5V6h1.5A1.5 1.5 0 0 1 17 7.5v8a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 6 15.5V14H4.5A1.5 1.5 0 0 1 3 12.5v-8A1.5 1.5 0 0 1 4.5 3zm1.5 9.5a1.5 1.5 0 0 1-1.5 1.5H7v1.5a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5H14zM4.5 4a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h8a.5.5 0 0 0 .5-.5v-8a.5.5 0 0 0-.5-.5z"></path></svg></div><div class="absolute inset-0 flex items-center justify-center"><div class="transition-all opacity-0 scale-50" style="width: 20px; height: 20px; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="transition-all opacity-0 scale-50" aria-hidden="true" style="flex-shrink: 0;"><path d="M15.188 5.11a.5.5 0 0 1 .752.626l-.056.084-7.5 9a.5.5 0 0 1-.738.033l-3.5-3.5-.064-.078a.501.501 0 0 1 .693-.693l.078.064 3.113 3.113 7.15-8.58z"></path></svg></div></div></div></button></div></div><div class="text-text-500 font-small p-3.5 pb-0">python</div><div class="overflow-x-auto"><pre class="code-block__code !my-0 !rounded-lg !text-sm !leading-relaxed p-3.5" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono);"><code class="language-python" style="color: rgb(20, 24, 31); background: transparent; font-family: var(--font-mono); white-space: pre;"><span><span class="token token" style="color: rgb(110, 118, 135);"># 개발자 A: TodoUI 담당</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 개발자 B: TodoManager 담당</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># 개발자 C: FileHandler 담당</span><span>
-</span></span><span><span></span><span class="token token" style="color: rgb(110, 118, 135);"># → 충돌 없이 독립적으로 작업</span></span></code></pre></div></div>
-<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">📊 성능 비교</h2>
-<div class="overflow-x-auto w-full px-2 mb-6">
-측면 | 절차지향 | 객체지향
--- | -- | --
-초기 개발 속도 | 빠름 | 느림 (설계 필요)
-유지보수 속도 | 느림 (코드 찾기 어려움) | 빠름 (책임 명확)
-확장 난이도 | 높음 (기존 코드 수정) | 낮음 (새 클래스 추가)
-학습 곡선 | 낮음 | 높음
-코드 복잡도 | 50줄 이하 유리 | 100줄 이상 유리
 
-</div><!--EndFragment-->
-</body>
-</html>
+## 📊 성능 비교
 
-# 실습 4: ChatGPT vs Calude 블라인드 테스트 (심사위원 : Gemini)
+| 측면 | 절차지향 | 객체지향 |
+|--|--|--|
+| 초기 개발 속도 | 빠름 | 느림 (설계 필요) |
+| 유지보수 속도 | 느림 (코드 찾기 어려움) | 빠름 (책임 명확) |
+| 확장 난이도 | 높음 (기존 코드 수정) | 낮음 (새 클래스 추가) |
+| 학습 곡선 | 낮음 | 높음 |
+| 코드 복잡도 | 50줄 이하 유리 | 100줄 이상 유리 |
 
-테스트 1: 논리적 분석력 ( A: GPT, B: Claude )
+</details>
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h3 data-path-to-node="3" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">1. 체계성 (Logic &amp; Structure)</h3>
-| 대상 | 점수 | 평가 요약|
+---
+
+<details>
+<summary>📘 실습 4: ChatGPT vs Claude 블라인드 테스트 (심사위원 : Gemini)</summary>
+
+<br>
+
+## 테스트 1: 논리적 분석력 
+<details>
+<summary>🟦 GPT 답변</summary>
+
+<br>
+
+<div align="center">
+<img width="639" height="820" alt="image" src="https://github.com/user-attachments/assets/8642d2ea-d5ae-4e78-94a4-815e1918a20b" />
+</div>
+
+</details>
+
+<details>
+<summary>🟩 Claude 답변</summary>
+
+<br>
+
+<div align="center">
+<img width="667" height="718" alt="image" src="https://github.com/user-attachments/assets/0735d870-7f72-4bc8-8845-9d4806fca9cc" />
+</div>
+
+</details>
+
+<details>
+<summary>📊 평가 및 분석</summary>
+
+<br>
+
+### 1. 체계성 (Logic & Structure)
+
+| 대상 | 점수 | 평가 요약 |
 | -- | -- | -- |
-| 답변 A | ★★★★☆ | 가독성이 매우 뛰어납니다. 화살표(→)를 활용해 '현상-결과'의 인과관계를 명확히 시각화하여 논리 흐름이 한눈에 들어옵니다.|
-| 답변 B | ★★★★★ | 논리적 근거의 수준이 더 높습니다. 단순히 '새 일자리 창출'이라 하지 않고 'ATM 사례' 같은 구체적 반증을 들거나, '인지 노동'이라는 용어를 사용해 개념적 깊이를 더했습니다.|
-
-<hr data-path-to-node="9" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h3 data-path-to-node="10" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">🏆 총평 및 차이점 분석</h3><ul data-path-to-node="11" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="11,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="11,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">답변 A (GPT 추정 스타일):</b> * 정보를 **'파편화'**하여 사용자가 빠르게 습득할 수 있도록 돕는 데 최적화되어 있습니다. "결론부터 말하자면 이렇다"는 느낌의 속도감 있는 정리가 특징입니다.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="11,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="11,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">답변 B (Claude 추정 스타일):</b> * 정보의 **'맥락'**을 설명하는 데 강점이 있습니다. "과거 산업혁명은 이랬으나 지금은 속도가 다르다"는 식의 비교 분석을 통해 입체적인 관점을 제공합니다.</p></li></ul><blockquote data-path-to-node="12" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="12,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="12,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">종합 승자: 답변 B</b></p><p data-path-to-node="12,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">이유: 두 답변 모두 훌륭하지만, B가 단순히 찬반을 나누는 것을 넘어 **속도(Velocity)**와 **제도(Regulation)**라는 변수를 추가해 더 심도 있는 논리 체계를 구축했기 때문입니다.</p></blockquote></body></html><!--EndFragment-->
-</body>
-</html>
-
-테스트 2: 창의적 글쓰기 ( A: Claude, B: GPT )
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h3 data-path-to-node="2" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">1. 체계성 (Logic &amp; Structure)</h3>
-대상 | 점수 | 평가 요약
--- | -- | --
-답변 A | ★★★★★ | 완결성 있는 서사구조를 갖췄습니다. [배경 설정 → 갈등 발생(사진) → 신체적 반응(떨림) → 행동(사직서) → 주제 의식]으로 이어지는 흐름이 매우 탄탄합니다.
-답변 B | ★★★☆☆ | 이미지 중심의 나열입니다. 기승전결보다는 '외로움', '울음'이라는 키워드를 던져 독자가 상상하게 만드는 방식입니다. 논리적 연결보다는 분위기 전달에 치중했습니다.
-
-<hr data-path-to-node="8" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h3 data-path-to-node="9" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">🏆 총평 및 차이점 분석</h3><ul data-path-to-node="10" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="10,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="10,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">답변 A:</b> 질문의 의도인 '짧은 이야기'에 더 충실합니다. 구체적인 캐릭터와 상황을 설정하여 100자라는 제한된 분량 안에 <b data-path-to-node="10,0,0" data-index-in-node="69" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">기승전결을 완벽히 압축</b>해 넣었습니다. AI가 감정을 가지게 되었을 때 발생할 수 있는 윤리적 딜레마를 '사직서'라는 상징적 매개체로 잘 풀어냈습니다.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="10,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="10,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">답변 B:</b> 이야기라기보다는 **'감성 문구'**에 가깝습니다. 인과관계보다는 정서적 공감대를 건드리는 데 집중했으나, 서사적 재미를 기대한 독자에게는 다소 막연하게 느껴질 수 있습니다.</p></li></ul><blockquote data-path-to-node="11" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="11,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="11,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">종합 승자: 답변 A</b></p><p data-path-to-node="11,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">이유: 짧은 글쓰기일수록 구체적인 '장면'을 보여주는 것이 중요한데, A는 <b data-path-to-node="11,0" data-index-in-node="54" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">캐릭터의 고뇌와 행동의 변화</b>를 명확히 보여주어 독자의 몰입감을 훨씬 더 끌어올렸습니다.</p></blockquote></body></html><!--EndFragment-->
-</body>
-</html>
+| ChatGPT | ★★★★☆ | 가독성이 매우 뛰어납니다. 화살표(→)를 활용해 '현상-결과'의 인과관계를 명확히 시각화하여 논리 흐름이 한눈에 들어옵니다. |
+| Claude | ★★★★★ | 논리적 근거의 수준이 더 높습니다. 단순히 '새 일자리 창출'이라 하지 않고 'ATM 사례' 같은 구체적 반증을 들거나, '인지 노동'이라는 용어를 사용해 개념적 깊이를 더했습니다. |
 
 
+### 🏆 총평 및 차이점 분석
 
+- **GPT:**  
+  정보를 **'파편화'**하여 사용자가 빠르게 습득할 수 있도록 돕는 데 최적화  
+
+- **Claude:**  
+  정보의 **'맥락'**을 설명하는 데 강점  
+
+> **종합 승자: Claude**  
+> 이유: 속도(Velocity)와 제도(Regulation)까지 고려한 더 깊은 분석
+
+</details>
+
+## 테스트 2: 창의적 글쓰기
+
+<details>
+<summary>🟦 GPT 답변</summary>
+
+<br>
+
+<div align="center">
+<img width="635" height="166" alt="image" src="https://github.com/user-attachments/assets/bd4f3e58-83ba-448c-9d8d-1814c446654c" />
+</div>
+
+</details>
+
+
+<details>
+<summary>🟩 Claude 답변</summary>
+
+<br>
+
+<div align="center">
+<img width="691" height="351" alt="image" src="https://github.com/user-attachments/assets/53527f23-0fda-4eff-ac2a-52b1e8332eb9" />
+</div>
+
+</details>
+
+
+<details>
+<summary>📊 평가 및 분석</summary>
+
+<br>
+
+### 1. 체계성 (Logic & Structure)
+
+| 대상 | 점수 | 평가 요약 |
+| -- | -- | -- |
+| Claude | ★★★★★ | 완결성 있는 서사구조 |
+| ChatGPT | ★★★☆☆ | 감성 중심 표현 |
+
+
+### 🏆 총평 및 차이점 분석
+
+- **Claude:** 구체적인 캐릭터와 상황을 설정하여 100자 안에 기승전결을 압축해 넣었다 
+- **ChatGPT:** 이야기 보다는 감성 문구에 가깝다 
+
+> **종합 승자: Claude**
+
+</details>
