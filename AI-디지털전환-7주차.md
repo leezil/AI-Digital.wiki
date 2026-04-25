@@ -138,8 +138,6 @@ gemini 분석 결과
 
 <details>
 <summary>ChatGPT</summary>
-
-ChatGPT
 ```
 2025~2026년은 “연 1회 → 월 단위 경쟁”으로 바뀐 AI 모델 폭발기였습니다. 단순 성능 향상을 넘어 멀티모달·에이전트·초장문 컨텍스트가 핵심 트렌드로 자리 잡았죠.
 아래에 시간순으로 핵심 모델 + 의미를 정리했습니다.
@@ -261,7 +259,6 @@ GPT-5.4, GPT-5.5
 <details>
 <summary>Claude</summary>
 
-Claude
 ```
 2025~2026년에 출시된 주요 AI 모델들을 시간순으로 정리해드리겠습니다.
 최신 정보를 확인하기 위해 웹 검색을 진행하겠습니다.
@@ -318,8 +315,6 @@ AI 에이전트 기능: 자율적으로 작업을 수행하는 에이전트 기�
 
 <details>
 <summary>Gemini</summary>
-
-Gemini
 ```
 <html>
 <body>
@@ -345,7 +340,6 @@ Gemini
 <details>
 <summary>평가 결과</summary>
 
-평가 결과
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
@@ -364,7 +358,6 @@ Gemini | 1/5 | 4/5 | 1/5 | 2/5
 <details>
 <summary>평가 근거</summary>
 
-평가 근거
 ChatGPT 답변은 GPT-4.5, GPT-5.2, GPT-5.4, GPT-5.5 같은 항목이 실제 공개 정보와 맞지 않거나 근거가 약해 최신성 정확도 점수가 낮습니다; 다만 모델·시기·의미를 시간순으로 길게 정리해 정보량은 많습니다.
 
 Claude 답변은 DeepSeek-V3, Claude 4, Gemini 2.0, Llama 4 등 여러 항목을 담았지만, 일부는 추정 표현을 섞어 신뢰도를 조금 살렸고 공개 시점이 비교적 맞는 항목도 있어 세 답변 중 가장 무난합니다.
@@ -376,7 +369,6 @@ Gemini 답변은 표 형태와 설명이 깔끔하지만 Llama 4의 1,000만 토
 <details>
 <summary>한줄 요약</summary>
 
-한줄 요약
 ChatGPT: 가장 길고 보기 좋지만, 사실 검증이 약합니다.
 
 Claude: 가장 안전하게 쓰려 했지만, 출처와 구체성이 부족합니다.
