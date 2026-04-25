@@ -84,8 +84,7 @@
 </details>
 
 <details>
-<summary>업로드한 코드 사진</summary>
-gemini 분석 결과
+<summary>gemini 분석 결과</summary>
 <p align="center">
 <img width="687" height="622" alt="image" src="https://github.com/user-attachments/assets/70719bda-4c08-4c19-921c-8537ce4e283c" />
 </p>
