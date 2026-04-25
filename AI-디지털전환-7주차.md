@@ -1,9 +1,70 @@
 # 실습 1
 
-step2: 기본 대화
+<details>
+<summary>step2: 기본 대화</summary>
 <img width="481" height="711" alt="image" src="https://github.com/user-attachments/assets/3f77fa77-b2f8-4a22-b511-1b62fb2b6a94" />
 
-step3: 실시간 웹 검색
+</details>
+
+<details>
+<summary>step3: 실시간 웹 검색</summary>
+질문1: 오늘 한국의 주요 IT뉴스 3가지와 의미를 알려주세요.
+<img width="750" height="621" alt="image" src="https://github.com/user-attachments/assets/0e8c0bc0-f35b-4143-8751-8304e107e005" />
+
+질문2: 2026년 현재 가장 인기 있는 AI도구 5가지와 특징을 알려주세요.
+<img width="635" height="546" alt="image" src="https://github.com/user-attachments/assets/e77527dc-41f8-47b9-8183-0ce93784637a" />
+
+질문3: 현재 서울 날씨와 이번 주 날씨 전망을 알려주세요.
+<img width="730" height="523" alt="image" src="https://github.com/user-attachments/assets/94bc207b-dff9-4371-9a71-d9a056f68bcb" />
+
+</details>
+
+# 실습 2: 멀티모달 - 이미지 분석
+
+<details>
+<summary>step1: 이미지 업로드 기본</summary>
+업로드한 이미지 
+<img width="808" height="540" alt="image" src="https://github.com/user-attachments/assets/54fd9a00-25cb-41f6-bc76-d61db36c9492" />
+Gemini 분석 결과
+<img width="570" height="649" alt="image" src="https://github.com/user-attachments/assets/da380f5f-05f7-4b08-9bc9-0334e4a24f00" />
+
+</details>
+
+<details>
+<summary>step2: OCR - 텍스트 추출</summary>
+
+업로드한 문서 사진(LLM 강의 PPT)
+<img width="1477" height="831" alt="image" src="https://github.com/user-attachments/assets/67b98b56-efd8-4602-8d02-9efb67134479" />
+
+Gemini 분석 결과
+<img width="663" height="679" alt="image" src="https://github.com/user-attachments/assets/48898091-0421-4058-8e02-8040417bd08f" />
+
+</details>
+
+<details>
+<summary>step3: 이미지 기반 질문</summary>
+업로드한 코드 사진
+<img width="820" height="915" alt="image" src="https://github.com/user-attachments/assets/4d079053-f79b-4c52-913f-e62a4b627580" />
+gemini 분석 결과
+<img width="687" height="622" alt="image" src="https://github.com/user-attachments/assets/70719bda-4c08-4c19-921c-8537ce4e283c" />
+
+</details>
+
+# 실습 3: Google 서비스 연동
+
+<details>
+<summary>step1: Youtube 영상 분석 실습 1</summary>
+
+</details>
+
+<details>
+<summary>step2: 기본 대화</summary>
+<img width="481" height="711" alt="image" src="https://github.com/user-attachments/assets/3f77fa77-b2f8-4a22-b511-1b62fb2b6a94" />
+
+</details>
+
+<details>
+<summary>step3: 실시간 웹 검색</summary>
 
 질문1: 오늘 한국의 주요 IT뉴스 3가지와 의미를 알려주세요.
 <img width="750" height="621" alt="image" src="https://github.com/user-attachments/assets/0e8c0bc0-f35b-4143-8751-8304e107e005" />
@@ -14,16 +75,21 @@ step3: 실시간 웹 검색
 질문3: 현재 서울 날씨와 이번 주 날씨 전망을 알려주세요.
 <img width="730" height="523" alt="image" src="https://github.com/user-attachments/assets/94bc207b-dff9-4371-9a71-d9a056f68bcb" />
 
+</details>
+
 # 실습 2: 멀티모달 - 이미지 분석
 
-step1: 이미지 업로드 기본
+<details>
+<summary>step1: 이미지 업로드 기본</summary>
 업로드한 이미지 
 <img width="808" height="540" alt="image" src="https://github.com/user-attachments/assets/54fd9a00-25cb-41f6-bc76-d61db36c9492" />
 Gemini 분석 결과
 <img width="570" height="649" alt="image" src="https://github.com/user-attachments/assets/da380f5f-05f7-4b08-9bc9-0334e4a24f00" />
 
+</details>
 
-step2: OCR - 텍스트 추출
+<details>
+<summary>step2: OCR - 텍스트 추출</summary>
 
 업로드한 문서 사진(LLM 강의 PPT)
 <img width="1477" height="831" alt="image" src="https://github.com/user-attachments/assets/67b98b56-efd8-4602-8d02-9efb67134479" />
@@ -31,72 +97,48 @@ step2: OCR - 텍스트 추출
 Gemini 분석 결과
 <img width="663" height="679" alt="image" src="https://github.com/user-attachments/assets/48898091-0421-4058-8e02-8040417bd08f" />
 
-step3: 이미지 기반 질문
+</details>
+
+<details>
+<summary>step3: 이미지 기반 질문</summary>
 업로드한 코드 사진
 <img width="820" height="915" alt="image" src="https://github.com/user-attachments/assets/4d079053-f79b-4c52-913f-e62a4b627580" />
 gemini 분석 결과
 <img width="687" height="622" alt="image" src="https://github.com/user-attachments/assets/70719bda-4c08-4c19-921c-8537ce4e283c" />
 
-
-# 실습 3: Google 서비스 연동
-step1: Youtube 영상 분석 실습 1
-
-step2: 기본 대화
-<img width="481" height="711" alt="image" src="https://github.com/user-attachments/assets/3f77fa77-b2f8-4a22-b511-1b62fb2b6a94" />
-
-step3: 실시간 웹 검색
-
-질문1: 오늘 한국의 주요 IT뉴스 3가지와 의미를 알려주세요.
-<img width="750" height="621" alt="image" src="https://github.com/user-attachments/assets/0e8c0bc0-f35b-4143-8751-8304e107e005" />
-
-질문2: 2026년 현재 가장 인기 있는 AI도구 5가지와 특징을 알려주세요.
-<img width="635" height="546" alt="image" src="https://github.com/user-attachments/assets/e77527dc-41f8-47b9-8183-0ce93784637a" />
-
-질문3: 현재 서울 날씨와 이번 주 날씨 전망을 알려주세요.
-<img width="730" height="523" alt="image" src="https://github.com/user-attachments/assets/94bc207b-dff9-4371-9a71-d9a056f68bcb" />
-
-# 실습 2: 멀티모달 - 이미지 분석
-
-step1: 이미지 업로드 기본
-업로드한 이미지 
-<img width="808" height="540" alt="image" src="https://github.com/user-attachments/assets/54fd9a00-25cb-41f6-bc76-d61db36c9492" />
-Gemini 분석 결과
-<img width="570" height="649" alt="image" src="https://github.com/user-attachments/assets/da380f5f-05f7-4b08-9bc9-0334e4a24f00" />
-
-
-step2: OCR - 텍스트 추출
-
-업로드한 문서 사진(LLM 강의 PPT)
-<img width="1477" height="831" alt="image" src="https://github.com/user-attachments/assets/67b98b56-efd8-4602-8d02-9efb67134479" />
-
-Gemini 분석 결과
-<img width="663" height="679" alt="image" src="https://github.com/user-attachments/assets/48898091-0421-4058-8e02-8040417bd08f" />
-
-step3: 이미지 기반 질문
-업로드한 코드 사진
-<img width="820" height="915" alt="image" src="https://github.com/user-attachments/assets/4d079053-f79b-4c52-913f-e62a4b627580" />
-gemini 분석 결과
-<img width="687" height="622" alt="image" src="https://github.com/user-attachments/assets/70719bda-4c08-4c19-921c-8537ce4e283c" />
-
+</details>
 
 # 실습 3: Google 서비스 연동
 
-step1: Youtube 영상 분석
+<details>
+<summary>step1: Youtube 영상 분석</summary>
 분석 영상 링크( 이 영상이 당신 인생을 바꿉니다. 바이브 코딩 1인 창업 3시간 통합본 )
 https://www.youtube.com/watch?v=P3jFI-VpyLg
 gemini 분석 결과
 <img width="624" height="501" alt="image" src="https://github.com/user-attachments/assets/37a22c5b-82e0-4660-9192-7c5041e94c27" />
 <img width="612" height="584" alt="image" src="https://github.com/user-attachments/assets/b64995d0-3c41-4837-8c82-ad260d914323" />
 
-step2: Google 검색 연동
+</details>
+
+<details>
+<summary>step2: Google 검색 연동</summary>
 <img width="586" height="554" alt="image" src="https://github.com/user-attachments/assets/09572897-354f-4806-9dce-422d66c3caf2" />
 <img width="617" height="419" alt="image" src="https://github.com/user-attachments/assets/527778e7-496a-472b-9086-3ed77bd7ef3d" />
 <img width="586" height="471" alt="image" src="https://github.com/user-attachments/assets/b5df1b24-acdc-4eec-b2f0-06f00bc3328c" />
 
-step3: 실용적 활용
+</details>
+
+<details>
+<summary>step3: 실용적 활용</summary>
 <img width="654" height="240" alt="image" src="https://github.com/user-attachments/assets/b0319977-4ea5-4c09-ae01-e7bc4cf9e62f" />
 
+</details>
+
 # 실습 4: 3대 AI 종합 비교
+
+<details>
+<summary>ChatGPT</summary>
+
 ChatGPT
 ```
 2025~2026년은 “연 1회 → 월 단위 경쟁”으로 바뀐 AI 모델 폭발기였습니다. 단순 성능 향상을 넘어 멀티모달·에이전트·초장문 컨텍스트가 핵심 트렌드로 자리 잡았죠.
@@ -213,6 +255,12 @@ GPT-5.4, GPT-5.5
 👉 2025는 “더 똑똑한 AI”,
 👉 2026은 “일을 대신하는 AI(Agent)”로 진화한 시기입니다.
 ```
+
+</details>
+
+<details>
+<summary>Claude</summary>
+
 Claude
 ```
 2025~2026년에 출시된 주요 AI 모델들을 시간순으로 정리해드리겠습니다.
@@ -266,6 +314,11 @@ AI 에이전트 기능: 자율적으로 작업을 수행하는 에이전트 기�
 더 구체적인 모델이나 특정 분야에 대해 궁금하신 점이 있으시면 말씀해주세요!
 ```
 
+</details>
+
+<details>
+<summary>Gemini</summary>
+
 Gemini
 ```
 <html>
@@ -285,7 +338,12 @@ Gemini
 </html>
 ```
 
-3대 AI 평가
+</details>
+
+## 3대 AI 평가
+
+<details>
+<summary>평가 결과</summary>
 
 평가 결과
 <html>
@@ -301,12 +359,22 @@ Gemini | 1/5 | 4/5 | 1/5 | 2/5
 </body>
 </html>
 
+</details>
+
+<details>
+<summary>평가 근거</summary>
+
 평가 근거
 ChatGPT 답변은 GPT-4.5, GPT-5.2, GPT-5.4, GPT-5.5 같은 항목이 실제 공개 정보와 맞지 않거나 근거가 약해 최신성 정확도 점수가 낮습니다; 다만 모델·시기·의미를 시간순으로 길게 정리해 정보량은 많습니다.
 
 Claude 답변은 DeepSeek-V3, Claude 4, Gemini 2.0, Llama 4 등 여러 항목을 담았지만, 일부는 추정 표현을 섞어 신뢰도를 조금 살렸고 공개 시점이 비교적 맞는 항목도 있어 세 답변 중 가장 무난합니다.
 
 Gemini 답변은 표 형태와 설명이 깔끔하지만 Llama 4의 1,000만 토큰, GPT-5.2/o3, Muse Spark 같은 내용은 검증된 공식 정보와 거리가 있어 정확성 점수가 낮습니다.
+
+</details>
+
+<details>
+<summary>한줄 요약</summary>
 
 한줄 요약
 ChatGPT: 가장 길고 보기 좋지만, 사실 검증이 약합니다.
@@ -315,3 +383,4 @@ Claude: 가장 안전하게 쓰려 했지만, 출처와 구체성이 부족합�
 
 Gemini: 구조는 좋지만, 사실 혼입이 많아 신뢰도는 떨어집니다.
 
+</details>
