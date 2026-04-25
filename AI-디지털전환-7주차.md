@@ -10,20 +10,27 @@
 
 <details>
 <summary>step3: 실시간 웹 검색</summary>
-질문1: 오늘 한국의 주요 IT뉴스 3가지와 의미를 알려주세요.
+
+<details>
+<summary>질문1: 오늘 한국의 주요 IT뉴스 3가지와 의미를 알려주세요.</summary>
 <p align="center">
 <img width="750" height="621" alt="image" src="https://github.com/user-attachments/assets/0e8c0bc0-f35b-4143-8751-8304e107e005" />
 </p>
+</details>
 
-질문2: 2026년 현재 가장 인기 있는 AI도구 5가지와 특징을 알려주세요.
+<details>
+<summary>질문2: 2026년 현재 가장 인기 있는 AI도구 5가지와 특징을 알려주세요.</summary>
 <p align="center">
 <img width="635" height="546" alt="image" src="https://github.com/user-attachments/assets/e77527dc-41f8-47b9-8183-0ce93784637a" />
 </p>
+</details>
 
-질문3: 현재 서울 날씨와 이번 주 날씨 전망을 알려주세요.
+<details>
+<summary>질문3: 현재 서울 날씨와 이번 주 날씨 전망을 알려주세요.</summary>
 <p align="center">
 <img width="730" height="523" alt="image" src="https://github.com/user-attachments/assets/94bc207b-dff9-4371-9a71-d9a056f68bcb" />
 </p>
+</details>
 
 </details>
 
@@ -31,42 +38,58 @@
 
 <details>
 <summary>step1: 이미지 업로드 기본</summary>
-업로드한 이미지 
+
+<details>
+<summary>업로드한 이미지 </summary>
 <p align="center">
 <img width="808" height="540" alt="image" src="https://github.com/user-attachments/assets/54fd9a00-25cb-41f6-bc76-d61db36c9492" />
 </p>
-Gemini 분석 결과
+</details>
+
+<details>
+<summary> Gemini 분석 결과 </summary>
 <p align="center">
 <img width="570" height="649" alt="image" src="https://github.com/user-attachments/assets/da380f5f-05f7-4b08-9bc9-0334e4a24f00" />
 </p>
+</details>
 
 </details>
 
 <details>
 <summary>step2: OCR - 텍스트 추출</summary>
 
-업로드한 문서 사진(LLM 강의 PPT)
+<details>
+<summary>업로드한 문서 사진(LLM 강의 PPT)</summary>
 <p align="center">
 <img width="1477" height="831" alt="image" src="https://github.com/user-attachments/assets/67b98b56-efd8-4602-8d02-9efb67134479" />
 </p>
+</details>
 
-Gemini 분석 결과
+<details>
+<summary>Gemini 분석 결과</summary>
+
 <p align="center">
 <img width="663" height="679" alt="image" src="https://github.com/user-attachments/assets/48898091-0421-4058-8e02-8040417bd08f" />
 </p>
-
+</details>
 </details>
 
 <details>
 <summary>step3: 이미지 기반 질문</summary>
-업로드한 코드 사진
+<details>
+<summary>업로드한 코드 사진</summary>
 <p align="center">
 <img width="820" height="915" alt="image" src="https://github.com/user-attachments/assets/4d079053-f79b-4c52-913f-e62a4b627580" />
 </p>
+</details>
+
+<details>
+<summary>업로드한 코드 사진</summary>
 gemini 분석 결과
 <p align="center">
 <img width="687" height="622" alt="image" src="https://github.com/user-attachments/assets/70719bda-4c08-4c19-921c-8537ce4e283c" />
 </p>
+</details>
 
 </details>
 
@@ -111,7 +134,7 @@ gemini 분석 결과
 
 <details>
 <summary>ChatGPT</summary>
-```
+
 2025~2026년은 “연 1회 → 월 단위 경쟁”으로 바뀐 AI 모델 폭발기였습니다. 단순 성능 향상을 넘어 멀티모달·에이전트·초장문 컨텍스트가 핵심 트렌드로 자리 잡았죠.
 아래에 시간순으로 핵심 모델 + 의미를 정리했습니다.
 
@@ -225,14 +248,15 @@ GPT-5.4, GPT-5.5
 
 👉 2025는 “더 똑똑한 AI”,
 👉 2026은 “일을 대신하는 AI(Agent)”로 진화한 시기입니다.
-```
+
+
 
 </details>
 
 <details>
 <summary>Claude</summary>
 
-```
+
 2025~2026년에 출시된 주요 AI 모델들을 시간순으로 정리해드리겠습니다.
 최신 정보를 확인하기 위해 웹 검색을 진행하겠습니다.
 2025-2026년에 출시된 주요 AI 모델들을 시간순으로 정리해드리겠습니다:
@@ -282,13 +306,13 @@ OpenAI의 새로운 모델들: GPT 시리즈 외 특화 모델들
 AI 에이전트 기능: 자율적으로 작업을 수행하는 에이전트 기능 강화
 
 더 구체적인 모델이나 특정 분야에 대해 궁금하신 점이 있으시면 말씀해주세요!
-```
+
 
 </details>
 
 <details>
 <summary>Gemini</summary>
-```
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><p data-path-to-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">2025년부터 2026년 현재까지 AI 업계는 단순히 '똑똑한 챗봇'을 넘어, 스스로 추론하고 도구를 사용하는 **'에이전틱 AI(Agentic AI)'**와 **'추론형 모델'**의 시대로 완전히 접어들었습니다.</p><p data-path-to-node="1" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">시간순으로 주요 모델의 출시 현황과 그 의의를 정리해 드립니다.</p><hr data-path-to-node="2" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h3 data-path-to-node="3" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">📅 2025~2026 주요 AI 모델 타임라인</h3>
@@ -304,7 +328,7 @@ AI 에이전트 기능: 자율적으로 작업을 수행하는 에이전트 기�
 <hr data-path-to-node="5" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h3 data-path-to-node="6" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">🚀 모델별 상세 특징 및 의의</h3><h4 data-path-to-node="7" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">1. Meta Llama 4 (2025. 04) - "오픈소스의 역습"</h4><ul data-path-to-node="8" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="8,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="8,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">특징:</b> 40조 개의 토큰으로 학습되었으며, 1,000만 토큰이라는 압도적인 컨텍스트 창을 제공합니다.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="8,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="8,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">의의:</b> 폐쇄형 모델(Closed Model)의 전유물이었던 고성능 추론을 누구나 무료로(상업적 이용 포함) 사용할 수 있게 하여, 기업들이 데이터 프라이버시를 지키며 자체 AI를 구축하는 기폭제가 되었습니다.</p></li></ul><h4 data-path-to-node="9" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">2. Anthropic Claude 4 (2025. 05) - "생각하는 AI"</h4><ul data-path-to-node="10" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="10,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="10,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">특징:</b> '인터리브 사고(Interleaved Thinking)' 기능을 통해 도구를 호출하는 도중에도 스스로 판단하고 수정합니다.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="10,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="10,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">의의:</b> 단순 답변 생성을 넘어 **'코딩 에이전트'**로서의 실무 능력을 증명했습니다. 개발자들 사이에서 Cursor 등 IDE와 결합하여 가장 선호되는 모델로 자리 잡았습니다.</p></li></ul><h4 data-path-to-node="11" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">3. OpenAI GPT-5 (2025. 08) - "자율적 에이전트의 완성"</h4><ul data-path-to-node="12" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="12,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="12,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">특징:</b> 이전 모델보다 훨씬 정교한 세계 모델(World Model)을 구축하여 물리적 상식과 복잡한 인과관계를 이해합니다.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="12,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="12,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">의의:</b> 사용자가 목표만 설정하면 스스로 계획을 세우고 외부 툴을 사용하여 업무를 완수하는 **'에이전틱 워크플로우'**를 대중화시켰습니다.</p></li></ul><h4 data-path-to-node="13" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">4. Google Gemini 2.0 &amp; 3.1 (2025~2026) - "생태계 통합의 끝판왕"</h4><ul data-path-to-node="14" style="padding-inline-start: 32px; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="14,0,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="14,0,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">특징:</b> 구글 검색, 안드로이드 OS, 워크스페이스와의 네이티브 결합.</p></li><li style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="14,1,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b data-path-to-node="14,1,0" data-index-in-node="0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">의의:</b> 정보를 '찾아주는' 단계를 넘어, 사용자의 일상과 업무 동선(지메일 작성, 일정 예약, 코드 배포)에 깊숙이 침투한 'OS형 AI'로 진화했습니다.</p></li></ul><hr data-path-to-node="15" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h3 data-path-to-node="16" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">💡 요약 및 전망</h3><p data-path-to-node="17" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">2025년이 **'추론 능력의 비약적 발전'**의 해였다면, 2026년은 그 능력을 바탕으로 **'실질적인 업무 자동화(Agent)'**와 **'오픈소스 모델의 상향 평준화'**가 이루어진 시기입니다.</p><p data-path-to-node="18" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">한세대 IT학부생으로서 프로젝트를 준비하신다면, 이제는 단순히 API를 호출하는 것을 넘어 **Llama 4를 로컬에서 미세조정(Fine-tuning)**하거나, <b data-path-to-node="18" data-index-in-node="91" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Claude 4의 에이전트 기능</b>을 활용해 복잡한 자동화 시스템을 설계해 보는 것이 취업 시장에서 강력한 경쟁력이 될 것입니다.</p></body></html><!--EndFragment-->
 </body>
 </html>
-```
+
 
 </details>
 
