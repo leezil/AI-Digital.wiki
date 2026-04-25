@@ -394,3 +394,24 @@ Claude: 가장 안전하게 쓰려 했지만, 출처와 구체성이 부족합�
 Gemini: 구조는 좋지만, 사실 혼입이 많아 신뢰도는 떨어집니다.
 
 </details>
+
+# 중간고사 준비
+<details>
+<summary>시험 범위 내용 요약</summary>
+<p align="center">
+<img width="540" height="397" alt="image" src="https://github.com/user-attachments/assets/8e641ada-2e61-4b06-a72f-2a771560be7e" />
+<img width="551" height="367" alt="image" src="https://github.com/user-attachments/assets/c636ed1e-4320-42b9-a3af-046cb41bec9a" />
+<img width="525" height="531" alt="image" src="https://github.com/user-attachments/assets/75c2b13d-827a-4179-91f3-a03fd0e6889e" />
+</p>
+</details>
+
+<details>
+<summary>시험 문제 출제 요청</summary>
+<p align="center">
+<img width="1357" height="607" alt="image" src="https://github.com/user-attachments/assets/23f5ed6e-95ba-4405-9a05-bf678b81426a" />
+<img width="540" height="627" alt="image" src="https://github.com/user-attachments/assets/ae3d0a4e-097f-463c-8163-b92d3d165ccd" />
+<img width="546" height="659" alt="image" src="https://github.com/user-attachments/assets/7bcdc71d-5621-42bf-ae33-5d15bc71fae8" />
+<img width="555" height="671" alt="image" src="https://github.com/user-attachments/assets/f4c5ff92-2c65-4b1f-b75f-f6d0f51d7de1" />
+
+</p>
+</details>
