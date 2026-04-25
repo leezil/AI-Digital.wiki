@@ -2,20 +2,28 @@
 
 <details>
 <summary>step2: 기본 대화</summary>
+<p align="center">
 <img width="481" height="711" alt="image" src="https://github.com/user-attachments/assets/3f77fa77-b2f8-4a22-b511-1b62fb2b6a94" />
+</p>
 
 </details>
 
 <details>
 <summary>step3: 실시간 웹 검색</summary>
 질문1: 오늘 한국의 주요 IT뉴스 3가지와 의미를 알려주세요.
+<p align="center">
 <img width="750" height="621" alt="image" src="https://github.com/user-attachments/assets/0e8c0bc0-f35b-4143-8751-8304e107e005" />
+</p>
 
 질문2: 2026년 현재 가장 인기 있는 AI도구 5가지와 특징을 알려주세요.
+<p align="center">
 <img width="635" height="546" alt="image" src="https://github.com/user-attachments/assets/e77527dc-41f8-47b9-8183-0ce93784637a" />
+</p>
 
 질문3: 현재 서울 날씨와 이번 주 날씨 전망을 알려주세요.
+<p align="center">
 <img width="730" height="523" alt="image" src="https://github.com/user-attachments/assets/94bc207b-dff9-4371-9a71-d9a056f68bcb" />
+</p>
 
 </details>
 
@@ -24,9 +32,13 @@
 <details>
 <summary>step1: 이미지 업로드 기본</summary>
 업로드한 이미지 
+<p align="center">
 <img width="808" height="540" alt="image" src="https://github.com/user-attachments/assets/54fd9a00-25cb-41f6-bc76-d61db36c9492" />
+</p>
 Gemini 분석 결과
+<p align="center">
 <img width="570" height="649" alt="image" src="https://github.com/user-attachments/assets/da380f5f-05f7-4b08-9bc9-0334e4a24f00" />
+</p>
 
 </details>
 
@@ -34,77 +46,27 @@ Gemini 분석 결과
 <summary>step2: OCR - 텍스트 추출</summary>
 
 업로드한 문서 사진(LLM 강의 PPT)
+<p align="center">
 <img width="1477" height="831" alt="image" src="https://github.com/user-attachments/assets/67b98b56-efd8-4602-8d02-9efb67134479" />
+</p>
 
 Gemini 분석 결과
+<p align="center">
 <img width="663" height="679" alt="image" src="https://github.com/user-attachments/assets/48898091-0421-4058-8e02-8040417bd08f" />
+</p>
 
 </details>
 
 <details>
 <summary>step3: 이미지 기반 질문</summary>
 업로드한 코드 사진
+<p align="center">
 <img width="820" height="915" alt="image" src="https://github.com/user-attachments/assets/4d079053-f79b-4c52-913f-e62a4b627580" />
+</p>
 gemini 분석 결과
+<p align="center">
 <img width="687" height="622" alt="image" src="https://github.com/user-attachments/assets/70719bda-4c08-4c19-921c-8537ce4e283c" />
-
-</details>
-
-# 실습 3: Google 서비스 연동
-
-<details>
-<summary>step1: Youtube 영상 분석 실습 1</summary>
-
-</details>
-
-<details>
-<summary>step2: 기본 대화</summary>
-<img width="481" height="711" alt="image" src="https://github.com/user-attachments/assets/3f77fa77-b2f8-4a22-b511-1b62fb2b6a94" />
-
-</details>
-
-<details>
-<summary>step3: 실시간 웹 검색</summary>
-
-질문1: 오늘 한국의 주요 IT뉴스 3가지와 의미를 알려주세요.
-<img width="750" height="621" alt="image" src="https://github.com/user-attachments/assets/0e8c0bc0-f35b-4143-8751-8304e107e005" />
-
-질문2: 2026년 현재 가장 인기 있는 AI도구 5가지와 특징을 알려주세요.
-<img width="635" height="546" alt="image" src="https://github.com/user-attachments/assets/e77527dc-41f8-47b9-8183-0ce93784637a" />
-
-질문3: 현재 서울 날씨와 이번 주 날씨 전망을 알려주세요.
-<img width="730" height="523" alt="image" src="https://github.com/user-attachments/assets/94bc207b-dff9-4371-9a71-d9a056f68bcb" />
-
-</details>
-
-# 실습 2: 멀티모달 - 이미지 분석
-
-<details>
-<summary>step1: 이미지 업로드 기본</summary>
-업로드한 이미지 
-<img width="808" height="540" alt="image" src="https://github.com/user-attachments/assets/54fd9a00-25cb-41f6-bc76-d61db36c9492" />
-Gemini 분석 결과
-<img width="570" height="649" alt="image" src="https://github.com/user-attachments/assets/da380f5f-05f7-4b08-9bc9-0334e4a24f00" />
-
-</details>
-
-<details>
-<summary>step2: OCR - 텍스트 추출</summary>
-
-업로드한 문서 사진(LLM 강의 PPT)
-<img width="1477" height="831" alt="image" src="https://github.com/user-attachments/assets/67b98b56-efd8-4602-8d02-9efb67134479" />
-
-Gemini 분석 결과
-<img width="663" height="679" alt="image" src="https://github.com/user-attachments/assets/48898091-0421-4058-8e02-8040417bd08f" />
-
-</details>
-
-<details>
-<summary>step3: 이미지 기반 질문</summary>
-업로드한 코드 사진
-<img width="820" height="915" alt="image" src="https://github.com/user-attachments/assets/4d079053-f79b-4c52-913f-e62a4b627580" />
-gemini 분석 결과
-<img width="687" height="622" alt="image" src="https://github.com/user-attachments/assets/70719bda-4c08-4c19-921c-8537ce4e283c" />
+</p>
 
 </details>
 
@@ -112,27 +74,38 @@ gemini 분석 결과
 
 <details>
 <summary>step1: Youtube 영상 분석</summary>
-분석 영상 링크( 이 영상이 당신 인생을 바꿉니다. 바이브 코딩 1인 창업 3시간 통합본 )
-https://www.youtube.com/watch?v=P3jFI-VpyLg
-gemini 분석 결과
-<img width="624" height="501" alt="image" src="https://github.com/user-attachments/assets/37a22c5b-82e0-4660-9192-7c5041e94c27" />
-<img width="612" height="584" alt="image" src="https://github.com/user-attachments/assets/b64995d0-3c41-4837-8c82-ad260d914323" />
+<p align="center">
+<img width="574" height="496" alt="image" src="https://github.com/user-attachments/assets/747f625c-6492-4987-86c3-ca2f3d4652a2" />
+</p>
+<p align="center">
+<img width="583" height="474" alt="image" src="https://github.com/user-attachments/assets/c592e5df-132b-431f-9b8f-f18a87a25c54" />
+</p>
 
 </details>
 
 <details>
 <summary>step2: Google 검색 연동</summary>
-<img width="586" height="554" alt="image" src="https://github.com/user-attachments/assets/09572897-354f-4806-9dce-422d66c3caf2" />
-<img width="617" height="419" alt="image" src="https://github.com/user-attachments/assets/527778e7-496a-472b-9086-3ed77bd7ef3d" />
-<img width="586" height="471" alt="image" src="https://github.com/user-attachments/assets/b5df1b24-acdc-4eec-b2f0-06f00bc3328c" />
+<p align="center">
+<img width="542" height="525" alt="image" src="https://github.com/user-attachments/assets/0df5f182-fb72-44c7-99b9-86b650a6b1fc" />
+</p>
+<p align="center">
+<img width="591" height="391" alt="image" src="https://github.com/user-attachments/assets/efcdbc06-349b-47a8-b65a-2bff1a526db7" />
+</p>
+<p align="center">
+<img width="559" height="446" alt="image" src="https://github.com/user-attachments/assets/b40925b9-6e4f-4f6a-9487-6f6c75990550" />
+</p>
 
 </details>
 
 <details>
-<summary>step3: 실용적 활용</summary>
-<img width="654" height="240" alt="image" src="https://github.com/user-attachments/assets/b0319977-4ea5-4c09-ae01-e7bc4cf9e62f" />
+<summary>step3: 실용적 활용 </summary>
+<p align="center">
+<img width="735" height="256" alt="image" src="https://github.com/user-attachments/assets/88d9b213-72f1-4721-add6-8cc19516528f" />
+</p>
 
 </details>
+
+
 
 # 실습 4: 3대 AI 종합 비교
 
@@ -340,18 +313,40 @@ AI 에이전트 기능: 자율적으로 작업을 수행하는 에이전트 기�
 <details>
 <summary>평가 결과</summary>
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-AI | 최신 정보 정확성 | 정보 풍부함 | 출처 제공 | 전반적 만족도
--- | -- | -- | -- | --
-ChatGPT | 1/5 | 4/5 | 1/5 | 2/5
-Claude | 2/5 | 3/5 | 2/5 | 3/5
-Gemini | 1/5 | 4/5 | 1/5 | 2/5
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+<table>
+<thead>
+<tr>
+<th>AI</th>
+<th>최신 정보 정확성</th>
+<th>정보 풍부함</th>
+<th>출처 제공</th>
+<th>전반적 만족도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT</td>
+<td>1/5</td>
+<td>4/5</td>
+<td>1/5</td>
+<td>2/5</td>
+</tr>
+<tr>
+<td>Claude</td>
+<td>2/5</td>
+<td>3/5</td>
+<td>2/5</td>
+<td>3/5</td>
+</tr>
+<tr>
+<td>Gemini</td>
+<td>1/5</td>
+<td>4/5</td>
+<td>1/5</td>
+<td>2/5</td>
+</tr>
+</tbody>
+</table>
 
 </details>
 
