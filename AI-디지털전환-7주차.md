@@ -14,5 +14,28 @@ step3: 실시간 웹 검색
 질문3: 현재 서울 날씨와 이번 주 날씨 전망을 알려주세요.
 <img width="730" height="523" alt="image" src="https://github.com/user-attachments/assets/94bc207b-dff9-4371-9a71-d9a056f68bcb" />
 
+# 실습 2: 멀티모달 - 이미지 분석
+
+step1: 이미지 업로드 기본
+업로드한 이미지 
+<img width="808" height="540" alt="image" src="https://github.com/user-attachments/assets/54fd9a00-25cb-41f6-bc76-d61db36c9492" />
+Gemini 분석 결과
+<img width="570" height="649" alt="image" src="https://github.com/user-attachments/assets/da380f5f-05f7-4b08-9bc9-0334e4a24f00" />
+
+
+step2: OCR - 텍스트 추출
+
+업로드한 문서 사진(LLM 강의 PPT)
+<img width="1477" height="831" alt="image" src="https://github.com/user-attachments/assets/67b98b56-efd8-4602-8d02-9efb67134479" />
+
+Gemini 분석 결과
+<img width="663" height="679" alt="image" src="https://github.com/user-attachments/assets/48898091-0421-4058-8e02-8040417bd08f" />
+
+step3: 이미지 기반 질문
+업로드한 코드 사진
+<img width="820" height="915" alt="image" src="https://github.com/user-attachments/assets/4d079053-f79b-4c52-913f-e62a4b627580" />
+gemini 분석 결과
+<img width="687" height="622" alt="image" src="https://github.com/user-attachments/assets/70719bda-4c08-4c19-921c-8537ce4e283c" />
+
 
 
