@@ -27,3 +27,13 @@ Step2,Step3 : 생성 옵션 조정 + 고급기능(스타일 참조)
 옵션 조정 및 생성 이미지
 <img width="1915" height="886" alt="image" src="https://github.com/user-attachments/assets/9208993f-f1cf-4444-8cf2-6a893f7735f7" />
 
+# 실습 3: 프롬프트 심화 실습
+미션 1: 나만의 캐릭터
+<img width="1479" height="834" alt="image" src="https://github.com/user-attachments/assets/f2744c19-3772-4035-82e7-dbd303b5f010" />
+미션 2: 풍경 이미지
+<img width="1477" height="834" alt="image" src="https://github.com/user-attachments/assets/ea14ceba-fff1-4380-a544-d97e2a41d6c0" />
+미션 3: 제품/로고 디자인
+<img width="1488" height="847" alt="image" src="https://github.com/user-attachments/assets/8bafd35f-5768-4772-aa00-ce9aa0df47af" />
+
+
+
