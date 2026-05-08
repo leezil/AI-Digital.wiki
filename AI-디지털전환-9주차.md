@@ -2,7 +2,7 @@
 <summary><h2>실습 1: Bing Image Creator</h2></summary>
 
 <details>
-<summary><h3>Step2: 기본 이미지 생성</h3></summary>
+<summary>Step2: 기본 이미지 생성</summary>
 
 ### 상세: 햇살 비치는 창가에 앉아 있는 귀여운 고양이, 수채화 스타일
 
@@ -23,7 +23,7 @@
 </details>
 
 <details>
-<summary><h3>Step3: 스타일 지정</h3></summary>
+<summary>Step3: 스타일 지정</summary>
 
 ### 파리 에펠탑 유화 스타일
 
@@ -67,7 +67,7 @@
 <summary><h2>실습 2: Adobe Firefly </h2></summary>
 
 <details>
-<summary><h3>Step2, Step3 : 생성 옵션 조정 + 고급기능(스타일 참조)</h3></summary>
+<summary>Step2, Step3 : 생성 옵션 조정 + 고급기능(스타일 참조)</summary>
 
 ### 참조 이미지
 
@@ -95,7 +95,7 @@
 <summary><h2>실습 3: 프롬프트 심화 실습 </h2></summary>
 
 <details>
-<summary><h3>미션 1: 나만의 캐릭터</h3></summary>
+<summary>미션 1: 나만의 캐릭터</summary>
 
 <div align="center">
 
@@ -106,7 +106,7 @@
 </details>
 
 <details>
-<summary><h3>미션 2: 풍경 이미지</h3></summary>
+<summary>미션 2: 풍경 이미지</summary>
 
 <div align="center">
 
@@ -117,7 +117,7 @@
 </details>
 
 <details>
-<summary><h3>미션 3: 제품/로고 디자인</h3></summary>
+<summary>미션 3: 제품/로고 디자인</summary>
 
 <div align="center">
 
@@ -146,7 +146,7 @@
 ---
 
 <details>
-<summary><h3>1. 이미지 생성 AI: 브랜드의 '얼굴' (로고 & 키보드 시각화)</h3></summary>
+<summary>1. 이미지 생성 AI: 브랜드의 '얼굴' (로고 & 키보드 시각화)</summary>
 
 ### 컨셉
 기계적 정밀함(PLC)과 유기적 생명력(식물)의 결합
@@ -163,7 +163,7 @@
 </details>
 
 <details>
-<summary><h3>2. 영상 생성 AI: 브랜드의 '비전' (홍보 영상)</h3></summary>
+<summary>2. 영상 생성 AI: 브랜드의 '비전' (홍보 영상)</summary>
 
 ### 컨셉
 "도시 한복판에서 자라나는 가장 완벽한 자연"
@@ -180,7 +180,7 @@
 </details>
 
 <details>
-<summary><h3>3. 음악 생성 AI: 브랜드의 '온도' (BGM)</h3></summary>
+<summary>3. 음악 생성 AI: 브랜드의 '온도' (BGM)</summary>
 
 ### 컨셉
 규칙적인 기계음(Beat)과 서정적인 선율(Melody)의 조화
@@ -194,7 +194,7 @@
 </details>
 
 <details>
-<summary><h3>AI 종합 프로젝트 실행 로드맵</h3></summary>
+<summary>AI 종합 프로젝트 실행 로드맵</summary>
 
 ### [Step 1] 로고 제작
 이미지 AI로 기업의 아이덴티티를 확립합니다. (명함 및 홍보 영상 첫 장면에 활용)
