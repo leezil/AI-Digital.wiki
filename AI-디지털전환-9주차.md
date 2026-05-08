@@ -146,7 +146,7 @@
 ---
 
 <details>
-<summary>1. 이미지 생성 AI: 브랜드의 '얼굴' (로고 & 키보드 시각화)</summary>
+<summary><h3>1. 이미지 생성 AI: 브랜드의 '얼굴' (로고 & 키보드 시각화)</h3></summary>
 
 ### 컨셉
 기계적 정밀함(PLC)과 유기적 생명력(식물)의 결합
@@ -163,7 +163,7 @@
 </details>
 
 <details>
-<summary>2. 영상 생성 AI: 브랜드의 '비전' (홍보 영상)</summary>
+<summary><h3>2. 영상 생성 AI: 브랜드의 '비전' (홍보 영상)</h3></summary>
 
 ### 컨셉
 "도시 한복판에서 자라나는 가장 완벽한 자연"
@@ -180,7 +180,7 @@
 </details>
 
 <details>
-<summary>3. 음악 생성 AI: 브랜드의 '온도' (BGM)</summary>
+<summary><h3>3. 음악 생성 AI: 브랜드의 '온도' (BGM)</h3></summary>
 
 ### 컨셉
 규칙적인 기계음(Beat)과 서정적인 선율(Melody)의 조화
@@ -194,7 +194,7 @@
 </details>
 
 <details>
-<summary>AI 종합 프로젝트 실행 로드맵</summary>
+<summary><h3>AI 종합 프로젝트 실행 로드맵</h3></summary>
 
 ### [Step 1] 로고 제작
 이미지 AI로 기업의 아이덴티티를 확립합니다. (명함 및 홍보 영상 첫 장면에 활용)
