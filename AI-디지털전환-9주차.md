@@ -1,7 +1,5 @@
-# 실습 1: Bing Image Creator
-
 <details open>
-<summary><h2>실습 1</h2></summary>
+<summary><h2>실습 1: Bing Image Creator</h2></summary>
 
 <details>
 <summary><h3>Step2: 기본 이미지 생성</h3></summary>
@@ -65,10 +63,8 @@
 
 ---
 
-# 실습 2: Adobe Firefly
-
 <details open>
-<summary><h2>실습 2 </h2></summary>
+<summary><h2>실습 2: Adobe Firefly </h2></summary>
 
 <details>
 <summary><h3>Step2, Step3 : 생성 옵션 조정 + 고급기능(스타일 참조)</h3></summary>
@@ -95,10 +91,8 @@
 
 ---
 
-# 실습 3: 프롬프트 심화 실습
-
 <details open>
-<summary><h2>실습 3 </h2></summary>
+<summary><h2>실습 3: 프롬프트 심화 실습 </h2></summary>
 
 <details>
 <summary><h3>미션 1: 나만의 캐릭터</h3></summary>
@@ -137,10 +131,8 @@
 
 ---
 
-# 실습 4: 종합 프로젝트 아이디어
-
 <details open>
-<summary><h2>실습 4 </h2></summary>
+<summary><h2>실습 4: 종합 프로젝트 아이디어 </h2></summary>
 
 ## 프로젝트 의도
 스마트팜 설비 연구 및 설치 업체의 브랜드 로고, 명함, 홍보영상(음악 포함)을 만드는 것을 목표로 함
